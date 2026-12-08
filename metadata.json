@@ -1,0 +1,6 @@
+{
+  "name": "Lung Cancer Prediction Using Machine Learning",
+  "description": "An end-to-end machine learning system for lung cancer risk prediction and model analysis",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

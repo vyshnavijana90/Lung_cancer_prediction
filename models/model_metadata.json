@@ -1,0 +1,785 @@
+{
+  "status": "trained",
+  "training_timestamp": "2026-12-06T17:59:42.321738",
+  "dataset_name": "Lung Cancer Survey Dataset (Kaggle)",
+  "source_file": "data/survey_lung_cancer.csv",
+  "total_records": 309,
+  "train_records": 247,
+  "test_records": 62,
+  "test_size": 0.2,
+  "random_state": 42,
+  "duplicate_strategy": "keep_all",
+  "feature_names_raw": [
+    "GENDER",
+    "AGE",
+    "SMOKING",
+    "YELLOW_FINGERS",
+    "ANXIETY",
+    "PEER_PRESSURE",
+    "CHRONIC DISEASE",
+    "FATIGUE",
+    "ALLERGY",
+    "WHEEZING",
+    "ALCOHOL CONSUMING",
+    "COUGHING",
+    "SHORTNESS OF BREATH",
+    "SWALLOWING DIFFICULTY",
+    "CHEST PAIN"
+  ],
+  "feature_names_transformed": [
+    "AGE",
+    "GENDER_M",
+    "SMOKING",
+    "YELLOW_FINGERS",
+    "ANXIETY",
+    "PEER_PRESSURE",
+    "CHRONIC DISEASE",
+    "FATIGUE",
+    "ALLERGY",
+    "WHEEZING",
+    "ALCOHOL CONSUMING",
+    "COUGHING",
+    "SHORTNESS OF BREATH",
+    "SWALLOWING DIFFICULTY",
+    "CHEST PAIN"
+  ],
+  "target_column": "LUNG_CANCER",
+  "models_trained": [
+    "Logistic Regression",
+    "Random Forest",
+    "XGBoost"
+  ],
+  "selected_model": "Random Forest",
+  "selection_rationale": "Random Forest was selected because it achieved the highest clinical F1-score of 95.33% and ROC-AUC of 94.21%. In medical screening, F1-score prioritizes sensitivity (recall) to minimize critical false negatives while maintaining precision against false alarms.",
+  "evaluation_results": {
+    "Logistic Regression": {
+      "accuracy": 0.9032,
+      "precision": 0.9286,
+      "recall": 0.963,
+      "f1": 0.9455,
+      "roc_auc": 0.9491,
+      "confusion_matrix": [
+        [
+          4,
+          4
+        ],
+        [
+          2,
+          52
+        ]
+      ],
+      "confusion_breakdown": {
+        "true_negatives": 4,
+        "false_positives": 4,
+        "false_negatives": 2,
+        "true_positives": 52
+      },
+      "classification_report": {
+        "NO": {
+          "precision": 0.6666666666666666,
+          "recall": 0.5,
+          "f1-score": 0.5714285714285714,
+          "support": 8.0
+        },
+        "YES": {
+          "precision": 0.9285714285714286,
+          "recall": 0.9629629629629629,
+          "f1-score": 0.9454545454545454,
+          "support": 54.0
+        },
+        "accuracy": 0.9032258064516129,
+        "macro avg": {
+          "precision": 0.7976190476190477,
+          "recall": 0.7314814814814814,
+          "f1-score": 0.7584415584415585,
+          "support": 62.0
+        },
+        "weighted avg": {
+          "precision": 0.8947772657450078,
+          "recall": 0.9032258064516129,
+          "f1-score": 0.8971931294511939,
+          "support": 62.0
+        }
+      },
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.0185
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.2222
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.2593
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.9074
+        },
+        {
+          "fpr": 0.375,
+          "tpr": 0.9074
+        },
+        {
+          "fpr": 0.375,
+          "tpr": 0.963
+        },
+        {
+          "fpr": 0.75,
+          "tpr": 0.963
+        },
+        {
+          "fpr": 0.75,
+          "tpr": 0.9815
+        },
+        {
+          "fpr": 0.875,
+          "tpr": 0.9815
+        },
+        {
+          "fpr": 0.875,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.9194,
+      "precision": 0.9623,
+      "recall": 0.9444,
+      "f1": 0.9533,
+      "roc_auc": 0.9421,
+      "confusion_matrix": [
+        [
+          6,
+          2
+        ],
+        [
+          3,
+          51
+        ]
+      ],
+      "confusion_breakdown": {
+        "true_negatives": 6,
+        "false_positives": 2,
+        "false_negatives": 3,
+        "true_positives": 51
+      },
+      "classification_report": {
+        "NO": {
+          "precision": 0.6666666666666666,
+          "recall": 0.75,
+          "f1-score": 0.7058823529411765,
+          "support": 8.0
+        },
+        "YES": {
+          "precision": 0.9622641509433962,
+          "recall": 0.9444444444444444,
+          "f1-score": 0.9532710280373832,
+          "support": 54.0
+        },
+        "accuracy": 0.9193548387096774,
+        "macro avg": {
+          "precision": 0.8144654088050314,
+          "recall": 0.8472222222222222,
+          "f1-score": 0.8295766904892798,
+          "support": 62.0
+        },
+        "weighted avg": {
+          "precision": 0.9241225400689795,
+          "recall": 0.9193548387096774,
+          "f1-score": 0.9213499086701307,
+          "support": 62.0
+        }
+      },
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.2222
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.4074
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.463
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.5
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.6481
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.7593
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.8889
+        },
+        {
+          "fpr": 0.25,
+          "tpr": 0.9074
+        },
+        {
+          "fpr": 0.25,
+          "tpr": 0.9444
+        },
+        {
+          "fpr": 0.75,
+          "tpr": 0.9444
+        },
+        {
+          "fpr": 0.75,
+          "tpr": 0.963
+        },
+        {
+          "fpr": 0.875,
+          "tpr": 0.963
+        },
+        {
+          "fpr": 0.875,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ]
+    },
+    "XGBoost": {
+      "accuracy": 0.8871,
+      "precision": 0.9273,
+      "recall": 0.9444,
+      "f1": 0.9358,
+      "roc_auc": 0.9236,
+      "confusion_matrix": [
+        [
+          4,
+          4
+        ],
+        [
+          3,
+          51
+        ]
+      ],
+      "confusion_breakdown": {
+        "true_negatives": 4,
+        "false_positives": 4,
+        "false_negatives": 3,
+        "true_positives": 51
+      },
+      "classification_report": {
+        "NO": {
+          "precision": 0.5714285714285714,
+          "recall": 0.5,
+          "f1-score": 0.5333333333333333,
+          "support": 8.0
+        },
+        "YES": {
+          "precision": 0.9272727272727272,
+          "recall": 0.9444444444444444,
+          "f1-score": 0.9357798165137615,
+          "support": 54.0
+        },
+        "accuracy": 0.8870967741935484,
+        "macro avg": {
+          "precision": 0.7493506493506493,
+          "recall": 0.7222222222222222,
+          "f1-score": 0.7345565749235474,
+          "support": 62.0
+        },
+        "weighted avg": {
+          "precision": 0.8813573523250942,
+          "recall": 0.8870967741935484,
+          "f1-score": 0.8838512380388676,
+          "support": 62.0
+        }
+      },
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.0185
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.4259
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.463
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.6852
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.7222
+        },
+        {
+          "fpr": 0.125,
+          "tpr": 0.7222
+        },
+        {
+          "fpr": 0.125,
+          "tpr": 0.7593
+        },
+        {
+          "fpr": 0.125,
+          "tpr": 0.7963
+        },
+        {
+          "fpr": 0.125,
+          "tpr": 0.8889
+        },
+        {
+          "fpr": 0.375,
+          "tpr": 0.8889
+        },
+        {
+          "fpr": 0.375,
+          "tpr": 0.9444
+        },
+        {
+          "fpr": 0.5,
+          "tpr": 0.9444
+        },
+        {
+          "fpr": 0.5,
+          "tpr": 0.9815
+        },
+        {
+          "fpr": 0.875,
+          "tpr": 0.9815
+        },
+        {
+          "fpr": 0.875,
+          "tpr": 1.0
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ]
+    }
+  },
+  "feature_importances": {
+    "Logistic Regression": [
+      {
+        "feature": "FATIGUE",
+        "importance": 0.1164,
+        "raw_coef": 1.4641
+      },
+      {
+        "feature": "ALLERGY",
+        "importance": 0.1153,
+        "raw_coef": 1.45
+      },
+      {
+        "feature": "CHRONIC DISEASE",
+        "importance": 0.1137,
+        "raw_coef": 1.4306
+      },
+      {
+        "feature": "ALCOHOL CONSUMING",
+        "importance": 0.1096,
+        "raw_coef": 1.379
+      },
+      {
+        "feature": "PEER_PRESSURE",
+        "importance": 0.1034,
+        "raw_coef": 1.3008
+      },
+      {
+        "feature": "SWALLOWING DIFFICULTY",
+        "importance": 0.0856,
+        "raw_coef": 1.0766
+      },
+      {
+        "feature": "COUGHING",
+        "importance": 0.0717,
+        "raw_coef": 0.9017
+      },
+      {
+        "feature": "YELLOW_FINGERS",
+        "importance": 0.0699,
+        "raw_coef": 0.8796
+      },
+      {
+        "feature": "WHEEZING",
+        "importance": 0.0643,
+        "raw_coef": 0.8092
+      },
+      {
+        "feature": "SMOKING",
+        "importance": 0.0509,
+        "raw_coef": 0.6404
+      },
+      {
+        "feature": "ANXIETY",
+        "importance": 0.0487,
+        "raw_coef": 0.6122
+      },
+      {
+        "feature": "CHEST PAIN",
+        "importance": 0.0406,
+        "raw_coef": 0.511
+      },
+      {
+        "feature": "AGE",
+        "importance": 0.0044,
+        "raw_coef": 0.0557
+      },
+      {
+        "feature": "SHORTNESS OF BREATH",
+        "importance": 0.0042,
+        "raw_coef": 0.0524
+      },
+      {
+        "feature": "GENDER_M",
+        "importance": 0.0011,
+        "raw_coef": -0.0142
+      }
+    ],
+    "Random Forest": [
+      {
+        "feature": "AGE",
+        "importance": 0.2128
+      },
+      {
+        "feature": "ALCOHOL CONSUMING",
+        "importance": 0.0852
+      },
+      {
+        "feature": "ALLERGY",
+        "importance": 0.0802
+      },
+      {
+        "feature": "PEER_PRESSURE",
+        "importance": 0.0707
+      },
+      {
+        "feature": "YELLOW_FINGERS",
+        "importance": 0.0638
+      },
+      {
+        "feature": "FATIGUE",
+        "importance": 0.0623
+      },
+      {
+        "feature": "CHRONIC DISEASE",
+        "importance": 0.0592
+      },
+      {
+        "feature": "WHEEZING",
+        "importance": 0.0549
+      },
+      {
+        "feature": "COUGHING",
+        "importance": 0.0529
+      },
+      {
+        "feature": "ANXIETY",
+        "importance": 0.0476
+      },
+      {
+        "feature": "SHORTNESS OF BREATH",
+        "importance": 0.0453
+      },
+      {
+        "feature": "CHEST PAIN",
+        "importance": 0.0442
+      },
+      {
+        "feature": "SWALLOWING DIFFICULTY",
+        "importance": 0.043
+      },
+      {
+        "feature": "GENDER_M",
+        "importance": 0.0419
+      },
+      {
+        "feature": "SMOKING",
+        "importance": 0.0359
+      }
+    ],
+    "XGBoost": [
+      {
+        "feature": "ALLERGY",
+        "importance": 0.2011
+      },
+      {
+        "feature": "SWALLOWING DIFFICULTY",
+        "importance": 0.1134
+      },
+      {
+        "feature": "ALCOHOL CONSUMING",
+        "importance": 0.1067
+      },
+      {
+        "feature": "PEER_PRESSURE",
+        "importance": 0.0975
+      },
+      {
+        "feature": "ANXIETY",
+        "importance": 0.0941
+      },
+      {
+        "feature": "YELLOW_FINGERS",
+        "importance": 0.0708
+      },
+      {
+        "feature": "FATIGUE",
+        "importance": 0.0629
+      },
+      {
+        "feature": "WHEEZING",
+        "importance": 0.0472
+      },
+      {
+        "feature": "CHRONIC DISEASE",
+        "importance": 0.0422
+      },
+      {
+        "feature": "CHEST PAIN",
+        "importance": 0.041
+      },
+      {
+        "feature": "GENDER_M",
+        "importance": 0.0314
+      },
+      {
+        "feature": "SMOKING",
+        "importance": 0.0275
+      },
+      {
+        "feature": "AGE",
+        "importance": 0.0222
+      },
+      {
+        "feature": "SHORTNESS OF BREATH",
+        "importance": 0.0211
+      },
+      {
+        "feature": "COUGHING",
+        "importance": 0.0208
+      }
+    ]
+  },
+  "shap_summary": [
+    {
+      "feature": "ALLERGY",
+      "mean_abs_shap": 0.0502
+    },
+    {
+      "feature": "ALCOHOL CONSUMING",
+      "mean_abs_shap": 0.0465
+    },
+    {
+      "feature": "PEER_PRESSURE",
+      "mean_abs_shap": 0.0386
+    },
+    {
+      "feature": "CHRONIC DISEASE",
+      "mean_abs_shap": 0.0358
+    },
+    {
+      "feature": "YELLOW_FINGERS",
+      "mean_abs_shap": 0.0339
+    },
+    {
+      "feature": "FATIGUE",
+      "mean_abs_shap": 0.0314
+    },
+    {
+      "feature": "SWALLOWING DIFFICULTY",
+      "mean_abs_shap": 0.0312
+    },
+    {
+      "feature": "COUGHING",
+      "mean_abs_shap": 0.0306
+    },
+    {
+      "feature": "WHEEZING",
+      "mean_abs_shap": 0.0298
+    },
+    {
+      "feature": "AGE",
+      "mean_abs_shap": 0.0182
+    },
+    {
+      "feature": "CHEST PAIN",
+      "mean_abs_shap": 0.0164
+    },
+    {
+      "feature": "ANXIETY",
+      "mean_abs_shap": 0.0161
+    },
+    {
+      "feature": "SMOKING",
+      "mean_abs_shap": 0.0125
+    },
+    {
+      "feature": "SHORTNESS OF BREATH",
+      "mean_abs_shap": 0.0095
+    },
+    {
+      "feature": "GENDER_M",
+      "mean_abs_shap": 0.0069
+    }
+  ],
+  "data_flow": {
+    "full_csv_loaded": {
+      "source_file": "data/survey_lung_cancer.csv",
+      "total_rows_loaded": 309,
+      "total_columns_loaded": 16,
+      "sampling_used": false,
+      "sample_description": "100% of rows loaded directly from CSV without any sampling, filtering, or manual truncation"
+    },
+    "dataset_validation": {
+      "validation_status": "PASSED",
+      "columns_validated": 16,
+      "expected_features_present": true,
+      "target_column_present": true,
+      "total_missing_values_detected": 0,
+      "missing_values_per_column": {
+        "GENDER": 0,
+        "AGE": 0,
+        "SMOKING": 0,
+        "YELLOW_FINGERS": 0,
+        "ANXIETY": 0,
+        "PEER_PRESSURE": 0,
+        "CHRONIC DISEASE": 0,
+        "FATIGUE": 0,
+        "ALLERGY": 0,
+        "WHEEZING": 0,
+        "ALCOHOL CONSUMING": 0,
+        "COUGHING": 0,
+        "SHORTNESS OF BREATH": 0,
+        "SWALLOWING DIFFICULTY": 0,
+        "CHEST PAIN": 0,
+        "LUNG_CANCER": 0
+      },
+      "data_types": {
+        "GENDER": "str",
+        "AGE": "int64",
+        "SMOKING": "int64",
+        "YELLOW_FINGERS": "int64",
+        "ANXIETY": "int64",
+        "PEER_PRESSURE": "int64",
+        "CHRONIC DISEASE": "int64",
+        "FATIGUE": "int64",
+        "ALLERGY": "int64",
+        "WHEEZING": "int64",
+        "ALCOHOL CONSUMING": "int64",
+        "COUGHING": "int64",
+        "SHORTNESS OF BREATH": "int64",
+        "SWALLOWING DIFFICULTY": "int64",
+        "CHEST PAIN": "int64",
+        "LUNG_CANCER": "str"
+      }
+    },
+    "handling_missing_and_duplicates": {
+      "duplicate_rows_detected": 33,
+      "duplicate_strategy_applied": "keep_all",
+      "duplicate_handling_rationale": "All 309 survey submissions retained (including 33 identical response patterns). In epidemiological survey studies, identical symptom profiles from distinct anonymous respondents represent real patient frequency.",
+      "total_rows_retained_for_ml": 309
+    },
+    "feature_target_separation": {
+      "feature_matrix_shape": [
+        309,
+        15
+      ],
+      "feature_columns": [
+        "GENDER",
+        "AGE",
+        "SMOKING",
+        "YELLOW_FINGERS",
+        "ANXIETY",
+        "PEER_PRESSURE",
+        "CHRONIC DISEASE",
+        "FATIGUE",
+        "ALLERGY",
+        "WHEEZING",
+        "ALCOHOL CONSUMING",
+        "COUGHING",
+        "SHORTNESS OF BREATH",
+        "SWALLOWING DIFFICULTY",
+        "CHEST PAIN"
+      ],
+      "target_column": "LUNG_CANCER",
+      "target_distribution": {
+        "YES": 270,
+        "NO": 39
+      },
+      "positive_class_percentage": 87.38
+    },
+    "train_test_split": {
+      "split_strategy": "Stratified train_test_split (stratify=y)",
+      "test_size_requested": 0.2,
+      "random_state": 42,
+      "total_instances": 309,
+      "train_instances_count": 247,
+      "test_instances_count": 62,
+      "train_percentage": 79.94,
+      "test_percentage": 20.06,
+      "train_class_distribution": {
+        "YES": 216,
+        "NO": 31
+      },
+      "test_class_distribution": {
+        "YES": 54,
+        "NO": 8
+      }
+    },
+    "training_set": {
+      "training_instances_fitted": 247,
+      "features_count": 15,
+      "features_list": [
+        "GENDER",
+        "AGE",
+        "SMOKING",
+        "YELLOW_FINGERS",
+        "ANXIETY",
+        "PEER_PRESSURE",
+        "CHRONIC DISEASE",
+        "FATIGUE",
+        "ALLERGY",
+        "WHEEZING",
+        "ALCOHOL CONSUMING",
+        "COUGHING",
+        "SHORTNESS OF BREATH",
+        "SWALLOWING DIFFICULTY",
+        "CHEST PAIN"
+      ],
+      "preprocessor_fitting": "Fitted strictly on training set (X_train) only to guarantee zero data leakage",
+      "models_trained": [
+        "Logistic Regression",
+        "Random Forest",
+        "XGBoost"
+      ]
+    }
+  }
+}
